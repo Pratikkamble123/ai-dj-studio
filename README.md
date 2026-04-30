@@ -11,7 +11,7 @@ AI DJ Studio is a modern, interactive DJ mixing web application that enables rea
 
 
 ### 🎛️ Full UI
-![Full UI](assets/screenshots/Dual Deck System.png)
+![Full UI](assets/screenshots/Dual.png)
 
 ### 🔀 Crossfader
 ![Crossfader](assets/screenshots/Crossfader.png)
