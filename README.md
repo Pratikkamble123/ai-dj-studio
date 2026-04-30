@@ -7,7 +7,7 @@ AI DJ Studio is a modern, interactive DJ mixing web application that enables rea
 
 ## 🚀 Live Demo
 
-👉 (Add your deployed link here – Netlify / Vercel / GitHub Pages)
+👉 [Deployed link here](https://ai-dj-studio-rho.vercel.app/)
 
 
 ### 🎛️ Full UI
